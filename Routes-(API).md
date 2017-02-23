@@ -51,21 +51,25 @@ Query param options:
 Response body:
 ```javascript
 {
-  /* Key of this document */
   "key": "key_of_document"
-  /* Value of this document */
   "value": "contents of document",
-  /* Timestamp that means when this document created */
   "_created_at": 1487808000000
-  /* Timestamp that means when this document expired */
   "_expires_at": 1487810000000
 }
 ```
+* `key`: Key of this document
+* `value`: Value of this document
+* `_created_at`: Timestamp that means when this document created
+* `_expires_at`: Timestamp that means when this document expired
 
 **[DELETE]** `/:collection/:key` : Remove document with specified key
 
 ### Advance / Scan API
-**[GET]** `/:collection/_scan/:key_regex` : Scan documents with key matched with specified regular expression
+**[GET]** `/:collection/_scan` : Scan documents with key matched with specified regular expression
+
+Query param options:
+* `from`: Key starts from
+* `to`: Key ends to
 
 Response body:
 ```javascript
@@ -82,17 +86,10 @@ Response body:
   ]
 }
 ```
+* `documents`: Array of documents as result
+ * `key`: Key of this document
+ * `value`: Value of this document
+ * `_created_at`: Timestamp that means when this document created
+ * `_expires_at`: Timestamp that means when this document expired
 
 **[DELETE]** `/:collection/_scan/:key_regex` : Delete documents with key matched with specified regular expression
-
-**[PUT]** `/:collection/_scan/:key_regex` : Update documents with key matched with specified regular expression
-
-Request body:
-```javascript
-{
-  /* Value of this document - EMPTY STRING will put when this field is not supplied */
-  "value": "put contents of document",
-  /* Option that when this document expired in seconds */
-  "expire": 10
-}
-```
