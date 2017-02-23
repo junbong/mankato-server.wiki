@@ -35,23 +35,16 @@ Response body:
   /* Value of this document */
   "value": "contents of document",
   /* Timestamp that means when this document created */
-  "created_at": 1487808000000
+  "_created_at": 1487808000000
   /* Timestamp that means when this document expired */
-  "expired_at": 1487810000000
+  "_expires_at": 1487810000000
 }
 ```
 
 **[POST]** `/:collection/:key` : Create new document with specified key
 
-Request body:
-```javascript
-{
-  /* Value of this document - EMPTY STRING will put when this field is not supplied */
-  "value": "put contents of document",
-  /* Option that when this document expired in seconds */
-  "expire": 10
-}
-```
+Query options:
+* `ttl` : Option that when this document expired in seconds
 
 Response body:
 ```javascript
@@ -61,9 +54,9 @@ Response body:
   /* Value of this document */
   "value": "contents of document",
   /* Timestamp that means when this document created */
-  "created_at": 1487808000000
+  "_created_at": 1487808000000
   /* Timestamp that means when this document expired */
-  "expired_at": 1487810000000
+  "_expires_at": 1487810000000
 }
 ```
 
@@ -74,32 +67,6 @@ Request body:
 {
   /* Option that whether fire expiration callback or not */
   "exp_callback": true
-}
-```
-
-**[PUT]** `/:collection/:key` : Update document with specified key
-
-Request body:
-```javascript
-{
-  /* Value of this document - EMPTY STRING will put when this field is not supplied */
-  "value": "put contents of document",
-  /* Option that when this document expired in seconds */
-  "expire": 10
-}
-```
-
-Response body:
-```javascript
-{
-  /* Key of this document */
-  "key": "key_of_document"
-  /* Value of this document */
-  "value": "contents of document",
-  /* Timestamp that means when this document created */
-  "created_at": 1487808000000
-  /* Timestamp that means when this document expired */
-  "expired_at": 1487810000000
 }
 ```
 
@@ -115,9 +82,9 @@ Response body:
     /* Value of this document */
     "value": "contents of document",
     /* Timestamp that means when this document created */
-    "created_at": 1487808000000
+    "_created_at": 1487808000000
     /* Timestamp that means when this document expired */
-    "expired_at": 1487810000000
+    "_expires_at": 1487810000000
   ]
 }
 ```
