@@ -1,4 +1,4 @@
-### Milestone 1 (Pre release)
+### Milestone#1 - Pre release
 * Routing
 * Data structures, indexes
 * Expiration callback by AMQP
