@@ -6,6 +6,16 @@
 ### Basic CRUD
 **[GET]** `/:collection` : Get properties of collection
 
+Response body:
+```javascript
+{
+  /* Name of this collection */
+  "name": "name_of_collection"
+  /* Number of documents in collection */
+  "size": 1
+}
+```
+
 **[POST]** `/:collection` : Create new collection with specified name
 
 **[DELETE]** `/:collection` : Remove collection with specified name, either all documents in collection
