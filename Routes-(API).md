@@ -78,6 +78,7 @@ Request body:
 ```
 
 **[PUT]** `/:collection/:key` : Update document with specified key
+
 Request body:
 ```javascript
 {
@@ -124,6 +125,7 @@ Response body:
 **[DELETE]** `/:collection/_scan/:key_regex` : Delete documents with key matched with specified regular expression
 
 **[PUT]** `/:collection/_scan/:key_regex` : Update documents with key matched with specified regular expression
+
 Request body:
 ```javascript
 {
