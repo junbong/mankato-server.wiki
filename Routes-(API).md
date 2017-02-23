@@ -30,18 +30,20 @@ Response body:
 Response body:
 ```javascript
 {
-  /* Key of this document */
   "key": "key_of_document"
-  /* Value of this document */
   "value": "contents of document",
-  /* Timestamp that means when this document created */
   "_created_at": 1487808000000
-  /* Timestamp that means when this document expired */
   "_expires_at": 1487810000000
 }
 ```
+* `key`: Key of this document
+* `value`: Value of this document
+* `_created_at`: Timestamp that means when this document created
+* `_expires_at`: Timestamp that means when this document expired
 
 **[POST]** `/:collection/:key` : Create new document with specified key
+
+Request body saved as value of document
 
 Query param options:
 * `ttl` : Option that when this document expired in seconds. If not set, document never be expired
