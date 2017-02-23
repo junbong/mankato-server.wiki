@@ -2,6 +2,6 @@ Wiki of mankato-server project.
 
 
 ### Index of content
-[Milestones](/Milestones)
-[Routes (API)](/Routes-(API))
+* [Milestones](/Junbong/mankato-server/wiki/Milestones)
+* [Routes (API)](/Junbong/mankato-server/wiki/Routes-(API))
 
