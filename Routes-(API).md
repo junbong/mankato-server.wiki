@@ -43,8 +43,8 @@ Response body:
 
 **[POST]** `/:collection/:key` : Create new document with specified key
 
-Query options:
-* `ttl` : Option that when this document expired in seconds
+Query param options:
+* `ttl` : Option that when this document expired in seconds. If not set, document never be expired
 
 Response body:
 ```javascript
@@ -61,14 +61,6 @@ Response body:
 ```
 
 **[DELETE]** `/:collection/:key` : Remove document with specified key
-
-Request body:
-```javascript
-{
-  /* Option that whether fire expiration callback or not */
-  "exp_callback": true
-}
-```
 
 ### Advance / Scan API
 **[GET]** `/:collection/_scan/:key_regex` : Scan documents with key matched with specified regular expression
