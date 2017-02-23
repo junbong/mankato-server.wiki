@@ -43,7 +43,10 @@ Response body:
 
 **[POST]** `/:collection/:key` : Create new document with specified key
 
-Request body saved as value of document
+Request body:
+```javascript
+/* Entire request body saved as value of document (as string) */
+```
 
 Query param options:
 * `ttl` : Option that when this document expired in seconds. If not set, document never be expired
@@ -92,4 +95,8 @@ Response body:
  * `_created_at`: Timestamp that means when this document created
  * `_expires_at`: Timestamp that means when this document expired
 
-**[DELETE]** `/:collection/_scan/:key_regex` : Delete documents with key matched with specified regular expression
+**[DELETE]** `/:collection/_scan` : Delete documents with key matched with specified regular expression
+
+Query param options:
+* `from`: Key starts from
+* `to`: Key ends to
